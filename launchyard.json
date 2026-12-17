@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Rapid Relay",
+    "slug": "rapid-relay",
+    "genre": "utility",
+    "seed": 472740200,
+    "os_target": "linux",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "terminal_mono",
+        "name": "Terminal Mono",
+        "desc": "Lime on charcoal",
+        "extra": {
+          "accent": "#A3E635",
+          "bg": "#111827",
+          "danger": "#F87171",
+          "text": "#E5E7EB"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -1,
+      "name_max": 53,
+      "notes_limit": 14,
+      "poll_ticks": 3,
+      "tone_shift": -2
+    },
+    "description": "Rapid Relay is a small tool built in Rust for one job: Log Scanner. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "c0da1e976f2cc4f081e3eca534a3250a39cf03843cb5872cc15572e585349e96",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
